@@ -1,5 +1,9 @@
 [barionleg zx/wiki](https://github.com/barionleg/zx/wiki/Home/)
 
+releases 1.0 & 4.0: https://github.com/barionleg/zx/releases/tag/4.0
+
+about .tzx to cassette: https://zx-pk.ru/archive/index.php/t-11074.html
+
 https://zxart.ee/rus/glavnaja/
 
 ![image](https://github.com/barionleg/zx/assets/102619282/4faff4cd-6618-4417-9b17-54dcd0288605)
