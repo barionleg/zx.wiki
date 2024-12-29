@@ -1,6 +1,7 @@
 [Welcome to the spectacol wiki!
 ](https://github.com/ibanknatoPrad/spectacol/wiki)
 
+https://en.wikipedia.org/wiki/ZX_Spectrum
 
 # Spectacol
 
