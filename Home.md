@@ -1,4 +1,4 @@
-[barionleg zx/wiki](https://github.com/barionleg/zx/wiki/Home/_edit)
+[barionleg zx/wiki](https://github.com/barionleg/zx/wiki/Home/)
 
 https://zxart.ee/rus/glavnaja/
 
