@@ -9,3 +9,7 @@ https://www.youtube.com/watch?v=fWdxkp9FhTk
 
 
 release .exe: https://github.com/aibolem/vortextracker/releases/tag/dev22
+
+Новый Vortex Tracker 2.5 
+
+https://hype.retroscene.org/blog/794.html
