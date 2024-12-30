@@ -3,6 +3,8 @@
 
 https://en.wikipedia.org/wiki/ZX_Spectrum
 
+fuse extensions: https://github.com/pcbsd/pbi/tree/master/modules/emulators/fuse/resources/share/fuse
+
 # Spectacol
 
 Spectacol (in Romanian it means **show**) is a [free](http://www.gnu.org/licenses/gpl-3.0.en.html) [ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum) emulator based on famous [FUSE spectrum emulator](http://fuse-emulator.sourceforge.net/) but it uses its own UI made in QML.
