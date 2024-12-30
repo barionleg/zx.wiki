@@ -11,3 +11,6 @@ https://zxart.ee/rus/glavnaja/
 
 https://www.youtube.com/watch?v=fWdxkp9FhTk
 
+https://zxaaa.net/ftp.html
+
+![image](https://github.com/user-attachments/assets/d083ed1f-50e2-48e7-b66a-ec3ad92e822e)
