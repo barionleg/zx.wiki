@@ -2,6 +2,9 @@
 
 # sound lokalt: K:\Users\28\Documents\Dokuments\Audacity\macro-output
 
+or
+
+https://github.com/barionleg/zx/blob/main/sample-sound/readme.md
 
 releases 1.0 & 4.0: https://github.com/barionleg/zx/releases/tag/4.0
 
