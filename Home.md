@@ -1,5 +1,8 @@
 [barionleg zx/wiki](https://github.com/barionleg/zx/wiki/Home/)
 
+# sound lokalt: K:\Users\28\Documents\Dokuments\Audacity\macro-output
+
+
 releases 1.0 & 4.0: https://github.com/barionleg/zx/releases/tag/4.0
 
 about .tzx to cassette: https://zx-pk.ru/archive/index.php/t-11074.html
