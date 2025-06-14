@@ -15,6 +15,9 @@ about .tzx to cassette: https://zx-pk.ru/archive/index.php/t-11074.html
 https://rutracker.org/forum/viewtopic.php?t=4111996
 
 
+https://pysdr.org/
+
+
 ![image](https://github.com/user-attachments/assets/4d051149-07d3-4723-a8dc-1581369b7277)
 
 
