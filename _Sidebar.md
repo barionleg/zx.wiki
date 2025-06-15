@@ -5,7 +5,7 @@
 
 направления движения управление (после джизни и везде).
 
-MuRTCEPS
+MuRTCEPS fo bJЯROШV
 
 ![image](https://github.com/user-attachments/assets/6c19cbbd-32b1-4eac-b4df-818b227707a0)
 
