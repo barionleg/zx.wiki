@@ -1,5 +1,6 @@
 The Encoding Process Developed to Translate Existing Textual Data into Color
 
+lockalтО: L:\Clones_github\46cp\zx_spectrum_prog2_mp3
  
 I have used several methods to turn existing text block into the [color text](https://www.christianfaur.com/color/Site/Picking%20Colors.html).  As well as a program to turn text into color image data.
  
