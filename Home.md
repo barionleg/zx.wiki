@@ -1,6 +1,6 @@
 [barionleg zx/wiki](https://github.com/barionleg/zx/wiki/Home/)
 
-# sound lokalt: K:\Users\28\Documents\Dokuments\Audacity\macro-output
+# sound lokalt: K:\Users\**\Documents\Dokuments\Audacity\macro-output
 
 or
 
