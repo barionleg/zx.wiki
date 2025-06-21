@@ -12,3 +12,6 @@ lockalt: E:\Users\***\Pictures\ck.png
 on image boron spectral spectrum. backgrunde: multigalaxer
 
 d'wårdginalet hos mig
+
+
+[ÅттŒ℞ PII](https://github.com/aibolem/00/wiki/%23-ჼОтe©ЛÅ-ჼÅTESLი-&&-NEW-Piჼ჻)
