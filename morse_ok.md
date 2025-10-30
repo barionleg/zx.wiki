@@ -1,5 +1,7 @@
 [Welcome to the morse wiki!](https://github.com/aibolem/morse/wiki/Home)
 
+https://aibolem.github.io/morse/
+
 ⟲ ⤽ 
 
 𒐕𒑰
