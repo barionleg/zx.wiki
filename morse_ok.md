@@ -1,5 +1,12 @@
 [Welcome to the morse wiki!](https://github.com/aibolem/morse/wiki/Home)
 
+
+```
+ ㅎ
+ აა
+(v)
+```
+
 https://aibolem.github.io/morse/
 
 ⟲ ⤽ 
