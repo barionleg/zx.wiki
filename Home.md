@@ -15,6 +15,8 @@ about .tzx to cassette: https://zx-pk.ru/archive/index.php/t-11074.html
 
 #  [k7zx](https://github.com/aibolem/otla/wiki)
 
+https://github.com/aibolem/otla/releases/tag/4.3 K7zx Release 4.3 & source ©°deB
+
 # similar name windows flash recorder, worse to test:  
 
 https://rutracker.org/forum/viewtopic.php?t=4111996
