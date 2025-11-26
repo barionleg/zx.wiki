@@ -1,5 +1,7 @@
 [Welcome to the otla wiki!](https://github.com/aibolem/otla/wiki/Home)
 
+Tool for loading programs into vintage computers via their cassette socket at high speed Vintage 8 bit machines used to load programs with cassette audiotapes. Data was encoded and decoded with an audio signal. Those days normal loading speed was about 1000 - 2000 bps. Proyecto O.T.L.A. will make loadings at 12000 bps or even faster using digital audio devices (cd and mp3 players , pc sound cards ...). Which means that loading a game will take less than one minute, normally about 30 seconds.
+
 <img width="1351" height="654" alt="image" src="https://github.com/user-attachments/assets/b1210703-f8b1-4a68-b446-634beaef1d80" />
 
 # Original text at:  https://github.com/aibolem/otla/blob/master/wiki
