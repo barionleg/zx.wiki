@@ -13,6 +13,8 @@ releases 1.0 & 4.0: https://github.com/barionleg/zx/releases/tag/4.0
 
 about .tzx to cassette: https://zx-pk.ru/archive/index.php/t-11074.html
 
+#  [k7zx](https://github.com/aibolem/otla/wiki)
+
 # similar name windows flash recorder, worse to test:  
 
 https://rutracker.org/forum/viewtopic.php?t=4111996
