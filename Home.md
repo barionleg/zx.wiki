@@ -40,3 +40,20 @@ https://www.youtube.com/watch?v=fWdxkp9FhTk
 https://zxaaa.net/ftp.html
 
 ![image](https://github.com/user-attachments/assets/d083ed1f-50e2-48e7-b66a-ec3ad92e822e)
+
+http://www.users.globalnet.co.uk/~jg27paw4/index.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/d0fb2184-e6a4-4d98-bc15-8ece7c842fe6" />
+
+http://www.users.globalnet.co.uk/~jg27paw4/yr04/yr04_29.htm
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/abcb44f3-e178-44ff-aa7d-feee29dd075b" />
+
+
+No Love between two different sex without ERICSSON (Erection Smell ერეკ ცუნი). We made & sending 🍃 Löves & try recive Love, but too Animy* 🌏 Plannett är 3_d ... 
+
+... maby I archive all if I not 🎻 feeling wemenkind until new years ewe ...
+
+*Animy = Animally 
+
+Anymally är autres märs ...
