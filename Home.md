@@ -1,5 +1,7 @@
 [barionleg zx/wiki](https://github.com/barionleg/zx/wiki/Home/)
 
+# daylee bookmarks: 20251126_K7Zx=K73x=1973_შიჩასახულებიანუტელეპორტირებულიჼ'"'"'1974*7*28=LuNAwAyRÄddNINgsTJÄNST
+
 
 # sound lokalt: 
 
